@@ -4,8 +4,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js",
+    "dev": "node initiate && nodemon index.js",
+    "start": "node initiate && node index.js",
     "seed:admin": "node createAdmin.js"
   },
   "dependencies": {
